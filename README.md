@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Workers KV](https://cloudflare.com)**  
-
-  Globally distributed, low-latency key-value data store cached across Cloudflare's 300+ edge locations for high-read-volume serverless applications.
-
-
-
-- **[Upstash Redis](https://upstash.com)**  
-
-  Serverless, globally replicated Redis-compatible key-value database featuring per-request pricing, durable storage, and edge-friendly REST APIs.
-
-
-
-- **[Redis Enterprise (Active-Active Geo-Distribution)](https://redis.io)**  
-
-  Enterprise-grade managed in-memory platform utilizing CRDTs (Conflict-Free Replicated Data Types) for local sub-millisecond reads and writes across global regions.
-
-
-
-- **[Amazon DynamoDB (Global Tables)](https://amazon.com)**  
-
-  Fully managed serverless key-value and document database offering active-active multi-region replication and single-digit millisecond performance at any scale.
-
-
-
-- **[Fauna](https://fauna.com)**  
-
-  Globally distributed serverless database combining key-value lookup speed with document-relational flexibility and strict serializability across regions.
-
-
-
-- **[Momento Cache](https://gomomento.com)**  
-
-  True serverless, zero-configuration in-memory edge cache providing predictable sub-millisecond latency and instant global elastic scaling via gRPC and HTTP APIs.
-
-
-
-- **[Deno KV (Deno Deploy)](https://deno.com)**  
-
-  Globally distributed key-value database built directly into the Deno runtime with ACID transactions, secondary indexes, and automatic multi-region replication.
-
-
-
-- **[Vercel KV](https://vercel.com)**  
-
-  Serverless, durable Redis-compatible edge key-value store tightly integrated with Vercel Edge Functions and Next.js for low-latency session and config storage.
-
-
-
-- **[Dragonfly Cloud](https://dragonflydb.io)**  
-
-  Managed cloud service for Dragonfly delivering multi-threaded, vertically and horizontally scalable Redis-compatible in-memory performance across regions.
-
-
-
-- **[KeyDB Enterprise / Managed](https://keydb.dev)**  
-
-  High-performance multi-threaded fork of Redis offering active-active multi-master replication and flash storage tiering for global edge deployments.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Workers KV](https://cloudflare.com)** | Globally distributed, low-latency key-value data store cached across Cloudflare's 300+ edge locations for high-read-volume serverless applications. | **$5/month** (Workers Paid plan; includes 10M reads/mo, then $0.50/M reads) | **Free Forever:** 100,000 reads/day, 1,000 writes/day, 1,000 deletes/day, 1,000 list requests/day, 1 GB storage |
+| **[Upstash Redis](https://upstash.com)** | Serverless, globally replicated Redis-compatible key-value database featuring per-request pricing, durable storage, and edge-friendly REST APIs. | **$0.20 per 100K commands** + $0.25/GB-month (Pay-As-You-Go) or **$10/month** (Fixed 250 MB) | **Free Forever:** 1 database, 250 MB storage, 500,000 commands/month, 10 GB bandwidth/month |
+| **[Redis Enterprise (Active-Active Geo-Distribution)](https://redis.io)** | Enterprise-grade managed in-memory platform utilizing CRDTs (Conflict-Free Replicated Data Types) for local sub-millisecond reads and writes across global regions. | **$5/month** (Essentials plan; Pro dedicated tier starts at $200/month) | **Free Forever:** 1 database, 30 MB memory, 100 ops/sec, 30 concurrent connections, 5 GB bandwidth/month |
+| **[Amazon DynamoDB (Global Tables)](https://amazon.com)** | Fully managed serverless key-value and document database offering active-active multi-region replication and single-digit millisecond performance at any scale. | **$0.25/GB-month** (Standard storage) + $0.125/M read units & $0.625/M write units (On-Demand) | **Free Forever (Always-Free):** 25 GB storage, 25 WCU, 25 RCU, 25 rWCUs (Global Tables), 2.5M Streams reads/month |
+| **[Fauna](https://fauna.com)** | Globally distributed serverless database combining key-value lookup speed with document-relational flexibility and strict serializability across regions. | **Defunct** (Hosted cloud service shut down May 30, 2025) | **Defunct** (Previously 5 databases, 1–5 GB storage, 100K TROs, 50K TWOs/month) |
+| **[Momento Cache](https://gomomento.com)** | True serverless, zero-configuration in-memory edge cache providing predictable sub-millisecond latency and instant global elastic scaling via gRPC and HTTP APIs. | **$0.05/GB** data transfer (after 200 GB/month included) | **Free Forever:** 50 GB data transfer/month, 100 MB hot storage/region, 100 ops/sec/region, 3 namespaces/region |
+| **[Deno KV (Deno Deploy)](https://deno.com)** | Globally distributed key-value database built directly into the Deno runtime with ACID transactions, secondary indexes, and automatic multi-region replication. | **$20/month** (Deno Deploy Pro; includes 5 GiB KV storage & 5M requests/mo) | **Free Forever:** 1 GiB KV storage, 1,000,000 read units/month, 500,000 write units/month |
+| **[Vercel KV](https://vercel.com)** | Serverless, durable Redis-compatible edge key-value store tightly integrated with Vercel Edge Functions and Next.js (powered by Upstash Redis via Vercel Marketplace). | **$0.20 per 100K commands** + $0.25/GB-month (via Upstash Marketplace) or **$20/month** (Vercel Pro) | **Free Forever:** 256 MB storage, ~3,000–10,000 commands/day (~500,000 commands/month) |
+| **[Dragonfly Cloud](https://dragonflydb.io)** | Managed cloud service for Dragonfly delivering multi-threaded, vertically and horizontally scalable Redis-compatible in-memory performance across regions. | **$36/month** (Flex Tier baseline; provisioned memory from $5.60–$8.00/GB-month) | **Free Trial:** $25 in trial credits (no credit card required; expires upon credit exhaustion) |
+| **[KeyDB Enterprise / Managed](https://keydb.dev)** | High-performance multi-threaded fork of Redis offering active-active multi-master replication and flash storage tiering for global edge deployments. | **$11–$16/month** (Third-party managed hosting e.g., Elestio 2 vCPU / 4 GB RAM; no first-party SaaS) | **Free Trial (Third-Party e.g., Elestio):** $20 trial credit valid for 3 days on entry-level VM (2 vCPU / 4 GB RAM) |
 
 
 
