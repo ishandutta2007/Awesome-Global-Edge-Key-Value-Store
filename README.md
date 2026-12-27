@@ -154,7 +154,17 @@ This repository tracks the top **SaaS platforms** and **open-source GitHub proje
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Edge-Key-Value-Store&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Global-Edge-Key-Value-Store&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Edge-Key-Value-Store&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Edge-Key-Value-Store&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new entries
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buying me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance.
 
 ---
 
