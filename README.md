@@ -60,81 +60,81 @@ This repository tracks the top **SaaS platforms** and **open-source GitHub proje
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub star count)*
+*(Sorted descending by GitHub Stars_Count)*
 
-- **[etcd](https://github.com/etcd-io/etcd)** [![GitHub stars](https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white)](https://github.com/etcd-io/etcd/stargazers)  
+- **[etcd](https://github.com/etcd-io/etcd)** [![GitHub_Stars](https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white)](https://github.com/etcd-io/etcd/stargazers)  
   CNCF graduated distributed, reliable key-value store powered by Raft consensus for strongly consistent configuration, service discovery, and metadata across regions.
 
-- **[RocksDB (Meta)](https://github.com/facebook/rocksdb)** [![GitHub stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
+- **[RocksDB (Meta)](https://github.com/facebook/rocksdb)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
   High-performance embeddable persistent key-value storage engine in C++ optimized for fast flash/NVMe storage and high-concurrency edge workloads.
 
-- **[Consul (HashiCorp)](https://github.com/hashicorp/consul)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/consul?style=social&color=white)](https://github.com/hashicorp/consul/stargazers)  
+- **[Consul (HashiCorp)](https://github.com/hashicorp/consul)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/consul?style=social&color=white)](https://github.com/hashicorp/consul/stargazers)  
   Distributed service networking and hierarchical key-value store supporting multi-datacenter WAN federation and real-time configuration watches.
 
-- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   Modern, multi-threaded in-memory datastore fully compatible with Redis and Memcached APIs, utilizing shared-nothing architecture and Dash hash tables for massive throughput.
 
-- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   Linux Foundation-backed, BSD-licensed open-source high-performance key-value datastore forked from Redis with multi-threaded I/O and cluster replication.
 
-- **[NATS Server (JetStream KV)](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+- **[NATS Server (JetStream KV)](https://github.com/nats-io/nats-server)** [![GitHub_Stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
   Globally federated, geo-distributed key-value buckets built directly into the NATS messaging mesh for edge-to-cloud state synchronization.
 
-- **[TiKV](https://github.com/tikv/tikv)** [![GitHub stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
+- **[TiKV](https://github.com/tikv/tikv)** [![GitHub_Stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
   CNCF graduated distributed transactional key-value database built in Rust on RocksDB and Raft, engineered for horizontal scalability and geo-replicated storage.
 
-- **[FoundationDB](https://github.com/apple/foundationdb)** [![GitHub stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
+- **[FoundationDB](https://github.com/apple/foundationdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
   Open-source, distributed, multi-region transactional key-value store designed for strict ACID guarantees, fault tolerance, and deterministic simulation testing.
 
-- **[BadgerDB (Dgraph)](https://github.com/dgraph-io/badger)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
+- **[BadgerDB (Dgraph)](https://github.com/dgraph-io/badger)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
   Fast, embeddable LSM-tree key-value database written in pure Go, optimized for SSDs and widely used as the storage engine for custom edge KV services.
 
-- **[Memcached](https://github.com/memcached/memcached)** [![GitHub stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
+- **[Memcached](https://github.com/memcached/memcached)** [![GitHub_Stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
   Ultra-lightweight, multi-threaded distributed in-memory key-value caching system battle-tested at massive scale.
 
-- **[Groupcache](https://github.com/golang/groupcache)** [![GitHub stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
+- **[Groupcache](https://github.com/golang/groupcache)** [![GitHub_Stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
   Distributed caching and cache-filling library in Go designed as a decentralized, peer-to-peer replacement for memcached pools at the edge.
 
-- **[Garnet (Microsoft Research)](https://github.com/microsoft/garnet)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
+- **[Garnet (Microsoft Research)](https://github.com/microsoft/garnet)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
   Remote cache-store from Microsoft Research offering ultra-low tail latency, high throughput, RESP protocol compatibility, and tiered memory/SSD storage.
 
-- **[KeyDB (Snapchat)](https://github.com/Snapchat/KeyDB)** [![GitHub stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
+- **[KeyDB (Snapchat)](https://github.com/Snapchat/KeyDB)** [![GitHub_Stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
   High-performance open-source drop-in replacement for Redis featuring true multithreading, active-active multi-master replication, and MVCC snapshots.
 
-- **[sled](https://github.com/spacejam/sled)** [![GitHub stars](https://img.shields.io/github/stars/spacejam/sled?style=social&color=white)](https://github.com/spacejam/sled/stargazers)  
+- **[sled](https://github.com/spacejam/sled)** [![GitHub_Stars](https://img.shields.io/github/stars/spacejam/sled?style=social&color=white)](https://github.com/spacejam/sled/stargazers)  
   Pure-Rust embedded key-value database offering lock-free operations and zero-copy reads for lightweight edge compute workers.
 
-- **[Pika (OpenAtom)](https://github.com/OpenAtomFoundation/pika)** [![GitHub stars](https://img.shields.io/github/stars/OpenAtomFoundation/pika?style=social&color=white)](https://github.com/OpenAtomFoundation/pika/stargazers)  
+- **[Pika (OpenAtom)](https://github.com/OpenAtomFoundation/pika)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenAtomFoundation/pika?style=social&color=white)](https://github.com/OpenAtomFoundation/pika/stargazers)  
   Large-capacity, Redis-compatible persistent key-value store backed by RocksDB supporting master-slave replication and multi-terabyte datasets.
 
-- **[Aerospike Community Edition](https://github.com/aerospike/aerospike-server)** [![GitHub stars](https://img.shields.io/github/stars/aerospike/aerospike-server?style=social&color=white)](https://github.com/aerospike/aerospike-server/stargazers)  
+- **[Aerospike Community Edition](https://github.com/aerospike/aerospike-server)** [![GitHub_Stars](https://img.shields.io/github/stars/aerospike/aerospike-server?style=social&color=white)](https://github.com/aerospike/aerospike-server/stargazers)  
   Flash-optimized, low-latency distributed key-value storage engine with cross-datacenter replication.
 
-- **[Kvrocks (Apache)](https://github.com/apache/kvrocks)** [![GitHub stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
+- **[Kvrocks (Apache)](https://github.com/apache/kvrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
   Distributed key-value NoSQL database compatible with the Redis protocol that uses RocksDB as its storage engine to scale beyond RAM limits with cross-datacenter replication.
 
-- **[redb](https://github.com/cberner/redb)** [![GitHub stars](https://img.shields.io/github/stars/cberner/redb?style=social&color=white)](https://github.com/cberner/redb/stargazers)  
+- **[redb](https://github.com/cberner/redb)** [![GitHub_Stars](https://img.shields.io/github/stars/cberner/redb?style=social&color=white)](https://github.com/cberner/redb/stargazers)  
   Pure-Rust, ACID-compliant embedded key-value store inspired by LMDB, ideal for memory-safe edge compute workers and local state caches.
 
-- **[Redka](https://github.com/nalgeon/redka)** [![GitHub stars](https://img.shields.io/github/stars/nalgeon/redka?style=social&color=white)](https://github.com/nalgeon/redka/stargazers)  
+- **[Redka](https://github.com/nalgeon/redka)** [![GitHub_Stars](https://img.shields.io/github/stars/nalgeon/redka?style=social&color=white)](https://github.com/nalgeon/redka/stargazers)  
   Lightweight open-source Redis-compatible key-value database built on top of SQLite, combining Redis data structures with ACID persistence and SQL querying.
 
-- **[LMDB (Lightning Memory-Mapped Database)](https://github.com/LMDB/lmdb)** [![GitHub stars](https://img.shields.io/github/stars/LMDB/lmdb?style=social&color=white)](https://github.com/LMDB/lmdb/stargazers)  
+- **[LMDB (Lightning Memory-Mapped Database)](https://github.com/LMDB/lmdb)** [![GitHub_Stars](https://img.shields.io/github/stars/LMDB/lmdb?style=social&color=white)](https://github.com/LMDB/lmdb/stargazers)  
   Ultra-fast, zero-copy memory-mapped B+tree embedded key-value store delivering nanosecond read latencies for edge nodes and read-heavy workloads.
 
-- **[Olric](https://github.com/olric-data/olric)** [![GitHub stars](https://img.shields.io/github/stars/olric-data/olric?style=social&color=white)](https://github.com/olric-data/olric/stargazers)  
+- **[Olric](https://github.com/olric-data/olric)** [![GitHub_Stars](https://img.shields.io/github/stars/olric-data/olric?style=social&color=white)](https://github.com/olric-data/olric/stargazers)  
   Distributed, embeddable in-memory key-value store and cache written in Go using a gossip protocol and consistent hashing across cluster nodes.
 
-- **[Corrosion (Fly.io)](https://github.com/superfly/corrosion)** [![GitHub stars](https://img.shields.io/github/stars/superfly/corrosion?style=social&color=white)](https://github.com/superfly/corrosion/stargazers)  
+- **[Corrosion (Fly.io)](https://github.com/superfly/corrosion)** [![GitHub_Stars](https://img.shields.io/github/stars/superfly/corrosion?style=social&color=white)](https://github.com/superfly/corrosion/stargazers)  
   Open-source CRDT-based distributed state and key-value replication service built in Rust using SWIM gossip to synchronize state across globally distributed edge machines.
 
-- **[Riak KV](https://github.com/basho/riak_kv)** [![GitHub stars](https://img.shields.io/github/stars/basho/riak_kv?style=social&color=white)](https://github.com/basho/riak_kv/stargazers)  
+- **[Riak KV](https://github.com/basho/riak_kv)** [![GitHub_Stars](https://img.shields.io/github/stars/basho/riak_kv?style=social&color=white)](https://github.com/basho/riak_kv/stargazers)  
   Dynamo-inspired, masterless, high-availability key-value storage resilient to network partitions.
 
-- **[Denokv (Open-Source Self-Hosted Engine)](https://github.com/denoland/denokv)** [![GitHub stars](https://img.shields.io/github/stars/denoland/denokv?style=social&color=white)](https://github.com/denoland/denokv/stargazers)  
+- **[Denokv (Open-Source Self-Hosted Engine)](https://github.com/denoland/denokv)** [![GitHub_Stars](https://img.shields.io/github/stars/denoland/denokv?style=social&color=white)](https://github.com/denoland/denokv/stargazers)  
   Open-source implementation of Deno KV backed by SQLite (single-node) or FoundationDB (distributed multi-region) with an HTTP KV Connect protocol.
 
-- **[Upstash SRH (Serverless Redis HTTP)](https://github.com/upstash/serverless-redis-http)** [![GitHub stars](https://img.shields.io/github/stars/upstash/serverless-redis-http?style=social&color=white)](https://github.com/upstash/serverless-redis-http/stargazers)  
+- **[Upstash SRH (Serverless Redis HTTP)](https://github.com/upstash/serverless-redis-http)** [![GitHub_Stars](https://img.shields.io/github/stars/upstash/serverless-redis-http?style=social&color=white)](https://github.com/upstash/serverless-redis-http/stargazers)  
   Open-source HTTP-to-Redis proxy enabling edge runtimes (Cloudflare Workers, Vercel Edge, Deno) to query self-hosted Valkey/Redis/Dragonfly instances over HTTP.
 
 > **💡 Architecture Tip:** Combine **Valkey** or **Dragonfly** (ultra-fast in-memory KV) with **TiKV** or **Denokv + FoundationDB** (strongly consistent distributed persistence), **Upstash SRH** (edge HTTP access), and **NATS JetStream KV** or **Corrosion** for globally synchronized edge state.
